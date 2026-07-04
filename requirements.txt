@@ -1,0 +1,7 @@
+numpy<2
+opencv-contrib-python<4.9
+opencv-python<4.9
+PyQt5>=5.15
+torch<2.5
+torchvision<0.17
+ultralytics>=8.4
